@@ -2,7 +2,7 @@ function convertToMonthlyReturnRate(yearlyReturnRate) {
   return yearlyReturnRate ** (1 / 12);
 }
 
-function generateReturnsArray(
+export function generateReturnsArray(
   startingAmount = 0,
   timeHorizon = 0,
   timePeriod = "monthly",
@@ -25,7 +25,7 @@ function generateReturnsArray(
     timePeriod === "monthly" ? timeHorizon : timeHorizon * 12;
 
   const referenceInvestmentObject = {
-    investAmount: startingAmount,
+    investedAmount: startingAmount,
     interestReturns: 0,
     totalInterestReturns: 0,
     month: 0,
